@@ -1,0 +1,31 @@
+{
+  "id": "f_sand_mound_tall",
+  "fg": "f_sand_mound_tall_0",
+  "multitile": true,
+  "additional_tiles": [
+    {
+      "id": "center",
+      "fg": "f_sand_mound_tall_1"
+    },
+    {
+      "id": "corner",
+      "fg": "f_sand_mound_tall_2"
+    },
+    {
+      "id": "edge",
+      "fg": "f_sand_mound_tall_3"
+    },
+    {
+      "id": "end_piece",
+      "fg": "f_sand_mound_tall_4"
+    },
+    {
+      "id": "t_connection",
+      "fg": "f_sand_mound_tall_5"
+    },
+    {
+      "id": "unconnected",
+      "fg": "f_sand_mound_tall_0"
+    }
+  ]
+}

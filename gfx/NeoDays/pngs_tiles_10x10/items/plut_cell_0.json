@@ -1,1 +1,7 @@
-{"id": "plut_cell", "fg": ["1229_plut_cell_0"], "rotates": false, "bg": []}
+{
+	"id": [
+		"plut_cell",
+		"RTG_coffee"
+	],
+	"fg": "1229_plut_cell_0"
+}
