@@ -1,0 +1,31 @@
+{
+  "id": "f_gravel_mound_short",
+  "fg": "f_gravel_mound_short_0",
+  "multitile": true,
+  "additional_tiles": [
+    {
+      "id": "center",
+      "fg": "f_gravel_mound_short_1"
+    },
+    {
+      "id": "corner",
+      "fg": "f_gravel_mound_short_2"
+    },
+    {
+      "id": "edge",
+      "fg": "f_gravel_mound_short_3"
+    },
+    {
+      "id": "end_piece",
+      "fg": "f_gravel_mound_short_4"
+    },
+    {
+      "id": "t_connection",
+      "fg": "f_gravel_mound_short_5"
+    },
+    {
+      "id": "unconnected",
+      "fg": "f_gravel_mound_short_0"
+    }
+  ]
+}
