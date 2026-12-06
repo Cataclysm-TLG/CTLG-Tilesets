@@ -5,6 +5,7 @@
     "motor_small",
     "motor_enhanced",
     "motor_tiny",
+    "motor_micro",
     "alternator_bicycle",
     "alternator_motorbike",
     "alternator_car",

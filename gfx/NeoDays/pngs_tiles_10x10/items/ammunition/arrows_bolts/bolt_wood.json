@@ -1,11 +1,12 @@
 {
   "id": [
-    "bolt_wood",
+  	"arrow_wood_crude",
+  	"bolt_crude",
+  	"bolt_simple_wood",
+  	"bolt_wood_broadhead",
     "bolt_wood_bodkin",
-    "bolt_simple_wood",
-    "bolt_makeshift",
-    "arrow_fire_hardened_fletched",
-    "arrow_heavy_fire_hardened_fletched"
+    "bolt_wood_tooth",
+    "bolt_wood_horn"
   ],
   "fg": "bolt_wood"
 }
