@@ -1,0 +1,13 @@
+[
+ {
+  "id": [ "rural_house1", "rural_house2" ],
+  "fg": [
+    "rural_house_north",
+    "rural_house_west",
+    "rural_house_south",
+    "rural_house_east"
+  ],
+  "rotates": true,
+  "bg": []
+ }
+]

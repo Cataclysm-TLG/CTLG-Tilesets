@@ -1,0 +1,13 @@
+[
+ {
+  "id": "cs_public_art_piece",
+  "fg": [
+    "public_art_piece_north",
+    "public_art_piece_west",
+    "public_art_piece_south",
+    "public_art_piece_east"
+  ],
+  "rotates": true,
+  "bg": []
+ }
+]
