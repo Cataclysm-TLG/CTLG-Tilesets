@@ -1,6 +1,6 @@
 [
  {
-  "id": house_farm,
+  "id": "house_farm",
   "fg": [
     "rural_house_north",
     "rural_house_west",
