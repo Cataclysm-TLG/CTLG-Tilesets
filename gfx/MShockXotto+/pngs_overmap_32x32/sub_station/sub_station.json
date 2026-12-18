@@ -1,0 +1,13 @@
+[
+ {
+  "id": "sub_station",
+  "fg": [
+    "sub_station_north",
+    "sub_station_west",
+    "sub_station_south",
+    "sub_station_east"
+  ],
+  "rotates": true,
+  "bg": [ ]
+ }
+]
