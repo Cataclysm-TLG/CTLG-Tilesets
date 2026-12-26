@@ -1,0 +1,13 @@
+[
+ {
+  "id": "sugar_house",
+  "fg": [
+    "sugar_house_north",
+    "sugar_house_west",
+    "sugar_house_south",
+    "sugar_house_east"
+  ],
+  "rotates": true,
+  "bg": [ ]
+ }
+]
