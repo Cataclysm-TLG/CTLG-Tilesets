@@ -1,0 +1,13 @@
+[
+ {
+  "id": "animalshelter",
+  "fg": [
+    "animalshelter_north",
+    "animalshelter_west",
+    "animalshelter_south",
+    "animalshelter_east"
+  ],
+  "rotates": true,
+  "bg": [ ]
+ }
+]
