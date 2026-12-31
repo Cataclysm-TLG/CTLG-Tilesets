@@ -1,0 +1,13 @@
+[
+ {
+  "id": "dojo_1",
+  "fg": [
+    "dojo_north",
+    "dojo_west",
+    "dojo_south",
+    "dojo_east"
+  ],
+  "rotates": true,
+  "bg": [ ]
+ }
+]
