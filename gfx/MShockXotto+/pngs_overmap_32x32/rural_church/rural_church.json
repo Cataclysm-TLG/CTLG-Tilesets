@@ -3,9 +3,9 @@
   "id": [ "rural_church_parking_massacre", "rural_church_parking" ],
   "fg": [ 
     "church_parking_north", 
-    "church_parking_east", 
+    "church_parking_west", 
     "church_parking_south", 
-    "church_parking_west"  
+    "church_parking_east"  
   ],
   "rotates": true,
   "bg": [ ]
@@ -14,9 +14,9 @@
   "id": [ "rural_church_massacre", "rural_church" ],
 "fg": [ 
   "rural_church_north", 
-  "rural_church_east", 
+  "rural_church_west", 
   "rural_church_south", 
-  "rural_church_west"  
+  "rural_church_east"  
 ],
   "rotates": true,
   "bg": [ ]
